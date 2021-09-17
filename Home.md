@@ -5,6 +5,7 @@ This page provides an overview of the qasmtools library and the overall director
 | Directory | Description |
 | --- | --- |
 | [`include`](#source) | The main source code directory |
+| `qasm` | Example openQASM source files |
 | `unit_tests` | Unit testing via [Google Test/Mock](https://github.com/google/googletest) (source included) |
 
 ## Source
